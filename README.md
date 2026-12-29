@@ -148,7 +148,7 @@ the field; media + volume keys still work):
 | Enter (also Numpad, Space)  | OK — activate                                       |
 | Esc / Backspace / BrowserBack | back                                              |
 | Home                        | Netflix home (closes overlays)                      |
-| Menu key (ContextMenu)      | DeckFlix menu                                       |
+| Insert key                   | DeckFlix menu                                       |
 | Page Up / Down              | page scroll                                         |
 | Media Play/Pause/Stop       | playback (player mode)                              |
 | Media FF / RW / Skip / Track | seek ∓10 s (player mode)                            |
